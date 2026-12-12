@@ -4,13 +4,17 @@
 
 Release artifacts and distribution for MockKiwi.
 
-## Overview
+## Tech Stack
 
-| Property | Value |
+| Component | Details |
 | :--- | :--- |
-| **Stack** | `Release` |
-| **Owner** | [candraprasetya](https://github.com/candraprasetya) |
-| **Repository** | [candraprasetya/mockkiwi_release](https://github.com/candraprasetya/mockkiwi_release) |
+| **Branch** | `main` |
+| **Primary Language** | `General` |
+
+## Project Structure
+
+- `assets/`
+- `latest.json`
 
 ## Getting Started
 
